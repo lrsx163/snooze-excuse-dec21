@@ -1,4 +1,8 @@
-"""Write the snooze excuse entry to /output/entry.txt."""
+"""Write the snooze excuse entry to /output/entry.txt.
+
+Gate: UTF-8 text of 1 to 200 characters, not only white space.
+The entry below is one sentence asking the alarm for five more minutes.
+"""
 
 import os
 
